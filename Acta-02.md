@@ -13,9 +13,9 @@
 2. Componer algún diagrama de la aplicación
 
 # Revisión tareas reuniones anteriores
-Se ha asignado el puesto al cuarto integrante
-Queda pendiente practicar un poco más con GitHub, pull requests, etc
+* Se ha asignado el puesto al cuarto integrante
+* Queda pendiente practicar un poco más con GitHub, pull requests, etc
 
 # Descripción de las decisiones tomadas
-Completar el trabajo de la sesión 2 en casa
-Empezar la elaboración de la documentación
+* Completar el trabajo de la sesión 2 en casa
+* Empezar la elaboración de la documentación
