@@ -9,7 +9,8 @@
 
 # Trabajo próxima sesión
 1. Corregir ligeramente la "relación" entre trabajo para la próxima sesión y revisión tareas anteriores
-2. Continuar con la práctica de las tecnologías de SOLID, React, e ir comenzando la implementación
+2. Corregir la documentación según lo mencionado en clase
+3. Continuar con la práctica de las tecnologías de SOLID, React, e ir comenzando la implementación
 
 # Revisión tareas reuniones anteriores
 * Completada la V0 de la documentación
