@@ -4,3 +4,4 @@
 * [Acta 3](https://github.com/Arquisoft/lomap_es3c/wiki/Acta-03)
 * [Acta 4](https://github.com/Arquisoft/lomap_es3c/wiki/Acta-04)
 * [Acta 5](https://github.com/Arquisoft/lomap_es3c/wiki/Acta-05)
+* [Acta 6](https://github.com/Arquisoft/lomap_es3c/wiki/Acta-06)
