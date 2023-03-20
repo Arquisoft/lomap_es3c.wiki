@@ -6,3 +6,4 @@
 * [Acta 5](https://github.com/Arquisoft/lomap_es3c/wiki/Acta-05)
 * [Acta 6](https://github.com/Arquisoft/lomap_es3c/wiki/Acta-06)
 * [Acta 7](https://github.com/Arquisoft/lomap_es3c/wiki/Acta-07)
+* [Acta 8](https://github.com/Arquisoft/lomap_es3c/wiki/Acta-08)
