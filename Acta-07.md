@@ -1,5 +1,5 @@
 # Fecha
-06/03/2023
+13/03/2023
 
 # Participantes
 * Enrique Hilanderas Corbillón - UO282867
@@ -10,7 +10,7 @@
 # Trabajo próxima sesión
 1. Completar la funcionalidad del registro.
 2. Completar la funcionalidad del inicio de sesión.
-3. Almacenar en los POD's la información relacionada con los mapas.
+3. Almacenar en los PODs la información relacionada con los mapas.
 4. Almacenar la sesión en la aplicación.
 5. Actualizar pequeña corrección en los requisitos de calidad.
 
@@ -20,4 +20,4 @@
 * Actualización de la documentación
 
 # Descripción de las decisiones tomadas
-* Usar expressjs y mongoose para la partde del backend.
+* Usar expressjs y mongoose para la parte del back-end.
