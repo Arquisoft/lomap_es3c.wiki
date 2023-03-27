@@ -8,7 +8,7 @@
 * Enrique Hilanderas Corbillón - UO282867
 
 # Trabajo próxima sesión
-* Asignación de tareas:
+# Asignación de tareas:
 Israel:
 1. Obtener información de los pods.
 2. Editar puntos del pod.
