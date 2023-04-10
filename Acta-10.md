@@ -27,5 +27,8 @@ Enrique:
 Alex y Jorge:
 1. Mejoras generales.
 
+# Revisión tareas reuniones anteriores
+Cada integrante ha completado las tareas asignadas en la anterior acta.
+
 # Descripción de las decisiones tomadas
 No se han tomado decisiones
