@@ -28,4 +28,4 @@ Alex y Jorge:
 1. Mejoras generales.
 
 # Descripción de las decisiones tomadas
-* No se han tomado decisiones
+No se han tomado decisiones
